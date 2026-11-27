@@ -4,6 +4,9 @@ PixelFit is a simple, browser-based image resizing and compression tool built us
 
 It allows users to upload images, customize dimensions, compress file sizes, and download processed images.
 
+
+
+
 ## Features
 
 - Upload images using drag and drop or file selection.
